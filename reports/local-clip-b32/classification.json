@@ -1,0 +1,239 @@
+{
+  "model_slug": "clip-vit-base-patch32",
+  "tasks": {
+    "articleType": {
+      "n_classes": 20,
+      "classes": [
+        "Tshirts",
+        "Shirts",
+        "Casual Shoes",
+        "Watches",
+        "Sports Shoes",
+        "Kurtas",
+        "Tops",
+        "Handbags",
+        "Heels",
+        "Sunglasses",
+        "Wallets",
+        "Flip Flops",
+        "Sandals",
+        "Briefs",
+        "Belts",
+        "Backpacks",
+        "Socks",
+        "Formal Shoes",
+        "Perfume and Body Mist",
+        "Jeans"
+      ],
+      "n_train": 23155,
+      "n_val": 3312,
+      "n_test": 6623,
+      "results": {
+        "image": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9202898550724637,
+            "macro_f1": 0.9229972142424938
+          },
+          "test": {
+            "accuracy": 0.9288841914540239,
+            "macro_f1": 0.9292915255940226
+          }
+        },
+        "text": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9767512077294686,
+            "macro_f1": 0.9780578783261216
+          },
+          "test": {
+            "accuracy": 0.9775026423071116,
+            "macro_f1": 0.9764152279035834
+          }
+        },
+        "tabular": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.4323671497584541,
+            "macro_f1": 0.3270872032337891
+          },
+          "test": {
+            "accuracy": 0.4491922089687453,
+            "macro_f1": 0.3379165142663446
+          }
+        },
+        "image+text": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9827898550724637,
+            "macro_f1": 0.9833922299028188
+          },
+          "test": {
+            "accuracy": 0.9826362675524687,
+            "macro_f1": 0.981735028631217
+          }
+        },
+        "all": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9836956521739131,
+            "macro_f1": 0.9845169660949145
+          },
+          "test": {
+            "accuracy": 0.9815793447078364,
+            "macro_f1": 0.9806046485289446
+          }
+        },
+        "all+fusion_mlp": {
+          "model": "late_fusion_mlp",
+          "val": {
+            "accuracy": 0.9842995169082126,
+            "macro_f1": 0.9863144834494925
+          },
+          "test": {
+            "accuracy": 0.984901102219538,
+            "macro_f1": 0.9840368600722151
+          }
+        }
+      },
+      "title_label_leakage": {
+        "all_rows": {
+          "fraction": 0.2992444847385917,
+          "n": 33090,
+          "definition": "share of rows whose productDisplayName contains every word of the label (case-insensitive substring)"
+        },
+        "test_rows": {
+          "fraction": 0.3018269666314359,
+          "n": 6623,
+          "definition": "share of rows whose productDisplayName contains every word of the label (case-insensitive substring)"
+        }
+      },
+      "best_model": {
+        "feature_set": "all+fusion_mlp",
+        "selected_by": "val macro_f1"
+      }
+    },
+    "usage": {
+      "n_classes": 4,
+      "classes": [
+        "Casual",
+        "Sports",
+        "Ethnic",
+        "Formal"
+      ],
+      "n_train": 30762,
+      "n_val": 4395,
+      "n_test": 8792,
+      "results": {
+        "image": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9080773606370875,
+            "macro_f1": 0.809294213806395
+          },
+          "test": {
+            "accuracy": 0.9055959963603276,
+            "macro_f1": 0.8037416582984194
+          }
+        },
+        "text": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9401592718998862,
+            "macro_f1": 0.8770439110982847
+          },
+          "test": {
+            "accuracy": 0.9325523202911737,
+            "macro_f1": 0.8636946136201895
+          }
+        },
+        "tabular": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.791353811149033,
+            "macro_f1": 0.30045558453643945
+          },
+          "test": {
+            "accuracy": 0.7879890809827116,
+            "macro_f1": 0.301667417862928
+          }
+        },
+        "image+text": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9510807736063709,
+            "macro_f1": 0.9011485089125566
+          },
+          "test": {
+            "accuracy": 0.9435850773430391,
+            "macro_f1": 0.8894287761708377
+          }
+        },
+        "all": {
+          "model": "logistic_regression",
+          "val": {
+            "accuracy": 0.9485779294653015,
+            "macro_f1": 0.8984367800442776
+          },
+          "test": {
+            "accuracy": 0.9455186533212011,
+            "macro_f1": 0.8928969798896168
+          }
+        },
+        "all+fusion_mlp": {
+          "model": "late_fusion_mlp",
+          "val": {
+            "accuracy": 0.9551763367463026,
+            "macro_f1": 0.9151894884561382
+          },
+          "test": {
+            "accuracy": 0.954049135577798,
+            "macro_f1": 0.9142039716585647
+          }
+        }
+      },
+      "best_model": {
+        "feature_set": "all+fusion_mlp",
+        "selected_by": "val macro_f1"
+      }
+    }
+  },
+  "train_summaries": {
+    "articleType": {
+      "model": "LateFusionMLP",
+      "device": "cpu",
+      "runtime_seconds": 44.43,
+      "trainable_parameters": 242324,
+      "trainable_parameters_pct": 100.0,
+      "epochs_trained": 29,
+      "best_val_macro_f1": 0.9863144834494925,
+      "hyperparameters": {
+        "hidden": 256,
+        "modality_dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "max_epochs": 60,
+        "patience": 10,
+        "optimizer": "AdamW"
+      }
+    },
+    "usage": {
+      "model": "LateFusionMLP",
+      "device": "cpu",
+      "runtime_seconds": 63.1,
+      "trainable_parameters": 238212,
+      "trainable_parameters_pct": 100.0,
+      "epochs_trained": 31,
+      "best_val_macro_f1": 0.9151894884561382,
+      "hyperparameters": {
+        "hidden": 256,
+        "modality_dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "max_epochs": 60,
+        "patience": 10,
+        "optimizer": "AdamW"
+      }
+    }
+  }
+}

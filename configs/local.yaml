@@ -1,0 +1,20 @@
+# The real run on the 4 GB RTX 3050 Ti laptop (~1 hour end to end).
+run_name: local-clip-b32
+seed: 42
+
+data:
+  max_samples: null # all ~44k rows
+
+tasks:
+  top_k: 20
+  min_count: 200
+
+embed:
+  model: openai/clip-vit-base-patch32
+  batch_size: 64
+
+umap:
+  max_points: 8000
+
+report:
+  report_to: none

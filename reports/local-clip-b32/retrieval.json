@@ -1,0 +1,30 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "n_test": 8815,
+  "convention": "ground truth for query i is test item i (same product)",
+  "text_to_image": {
+    "recall@1": 0.07464549064095292,
+    "recall@5": 0.21871809415768576,
+    "recall@10": 0.3158252977878616,
+    "mrr": 0.15556263114927837,
+    "median_rank": 27.0
+  },
+  "image_to_text": {
+    "recall@1": 0.07680090754395916,
+    "recall@5": 0.21520136131593873,
+    "recall@10": 0.30822461712989224,
+    "mrr": 0.15473772198605773,
+    "median_rank": 28.0
+  },
+  "faiss_index": {
+    "path": "data\\index\\clip-vit-base-patch32.faiss",
+    "n_vectors": 44072,
+    "dim": 512
+  },
+  "free_text_queries": [
+    "red dress for women",
+    "black leather formal shoes for men",
+    "blue denim jeans",
+    "sports watch"
+  ]
+}

@@ -1,0 +1,20 @@
+# Scale-up on a Kaggle/Colab T4 (16 GB, fp16 only - no bf16).
+run_name: kaggle-clip-l14
+seed: 42
+
+data:
+  max_samples: null
+
+tasks:
+  top_k: 20
+  min_count: 200
+
+embed:
+  model: openai/clip-vit-large-patch14
+  batch_size: 32
+
+umap:
+  max_points: 8000
+
+report:
+  report_to: none

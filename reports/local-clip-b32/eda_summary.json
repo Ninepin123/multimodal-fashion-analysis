@@ -1,0 +1,51 @@
+{
+  "dataset": "ashraq/fashion-product-images-small",
+  "split": "train",
+  "n_rows_raw": 44072,
+  "n_rows": 44072,
+  "rows_per_split": {
+    "train": 30849,
+    "test": 8815,
+    "val": 4408
+  },
+  "n_classes": {
+    "masterCategory": 7,
+    "subCategory": 45,
+    "articleType": 141,
+    "baseColour": 46,
+    "season": 4,
+    "usage": 8,
+    "gender": 5
+  },
+  "missing_values_raw": {
+    "id": 0,
+    "gender": 0,
+    "masterCategory": 0,
+    "subCategory": 0,
+    "articleType": 0,
+    "baseColour": 0,
+    "season": 0,
+    "usage": 0,
+    "productDisplayName": 0
+  },
+  "missing_values_after_cleaning": {
+    "id": 0,
+    "gender": 0,
+    "masterCategory": 0,
+    "subCategory": 0,
+    "articleType": 0,
+    "baseColour": 0,
+    "season": 0,
+    "usage": 0,
+    "productDisplayName": 0
+  },
+  "year_range": [
+    2007,
+    2019
+  ],
+  "title_length_words": {
+    "mean": 5.786190778725722,
+    "median": 6.0,
+    "max": 14
+  }
+}

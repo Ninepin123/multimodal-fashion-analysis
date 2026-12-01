@@ -1,0 +1,64 @@
+{
+  "run_name": "local-clip-b32",
+  "seed": 42,
+  "data": {
+    "dataset": "ashraq/fashion-product-images-small",
+    "split": "train",
+    "max_samples": null,
+    "test_size": 0.2,
+    "val_size": 0.1,
+    "key_columns": [
+      "id",
+      "gender",
+      "masterCategory",
+      "subCategory",
+      "articleType",
+      "baseColour",
+      "season",
+      "usage",
+      "productDisplayName"
+    ]
+  },
+  "tasks": {
+    "top_k": 20,
+    "min_count": 200
+  },
+  "embed": {
+    "model": "openai/clip-vit-base-patch32",
+    "batch_size": 64,
+    "device": "auto",
+    "max_text_length": null
+  },
+  "classify": {
+    "C": 1.0,
+    "max_iter": 2000,
+    "fusion_hidden": 256,
+    "fusion_dropout": 0.1,
+    "fusion_epochs": 60,
+    "fusion_batch_size": 64,
+    "fusion_lr": 0.001,
+    "fusion_patience": 10
+  },
+  "umap": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "max_points": 8000,
+    "hdbscan_min_cluster_size": 50
+  },
+  "retrieval": {
+    "recall_ks": [
+      1,
+      5,
+      10
+    ],
+    "free_text_queries": [
+      "red dress for women",
+      "black leather formal shoes for men",
+      "blue denim jeans",
+      "sports watch"
+    ]
+  },
+  "report": {
+    "report_to": "none"
+  }
+}

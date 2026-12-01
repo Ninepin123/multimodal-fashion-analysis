@@ -1,0 +1,66 @@
+{
+  "n_points": 8000,
+  "umap": {
+    "n_neighbors": 15,
+    "min_dist": 0.1,
+    "metric": "cosine",
+    "seed": 42,
+    "note": "metrics computed on the same seeded subsample as the 2-D map"
+  },
+  "embeddings": {
+    "image": {
+      "kmeans": {
+        "k": 7,
+        "nmi_masterCategory": 0.6214866975351686,
+        "ari_masterCategory": 0.409751151546502,
+        "nmi_articleType": 0.5482099040876443,
+        "ari_articleType": 0.25810880510004736
+      },
+      "hdbscan": {
+        "min_cluster_size": 50,
+        "n_clusters": 21,
+        "noise_fraction": 0.02775,
+        "nmi_masterCategory": 0.6011012032500397,
+        "ari_masterCategory": 0.37119769728596186,
+        "nmi_articleType": 0.6979018610031541,
+        "ari_articleType": 0.3753887506086545
+      }
+    },
+    "text": {
+      "kmeans": {
+        "k": 7,
+        "nmi_masterCategory": 0.5171694343634182,
+        "ari_masterCategory": 0.3417432651661888,
+        "nmi_articleType": 0.5576965017507075,
+        "ari_articleType": 0.34017978396718557
+      },
+      "hdbscan": {
+        "min_cluster_size": 50,
+        "n_clusters": 17,
+        "noise_fraction": 0.047,
+        "nmi_masterCategory": 0.6039183549755975,
+        "ari_masterCategory": 0.6325998860524863,
+        "nmi_articleType": 0.5911921797470113,
+        "ari_articleType": 0.22789051968541127
+      }
+    },
+    "image+text": {
+      "kmeans": {
+        "k": 7,
+        "nmi_masterCategory": 0.6281636022111609,
+        "ari_masterCategory": 0.4559068162138891,
+        "nmi_articleType": 0.6179895730695226,
+        "ari_articleType": 0.35184312102282467
+      },
+      "hdbscan": {
+        "min_cluster_size": 50,
+        "n_clusters": 22,
+        "noise_fraction": 0.039,
+        "nmi_masterCategory": 0.6076392030748345,
+        "ari_masterCategory": 0.4958266291655189,
+        "nmi_articleType": 0.6963842351207667,
+        "ari_articleType": 0.3220282779086131
+      }
+    }
+  }
+}

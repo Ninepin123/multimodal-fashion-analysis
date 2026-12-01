@@ -1,0 +1,20 @@
+# Tiny smoke run: finishes in a few minutes on the 4 GB laptop.
+run_name: smoke
+seed: 42
+
+data:
+  max_samples: 600 # stratified sample of the full dataset
+
+tasks:
+  top_k: 8
+  min_count: 20
+
+embed:
+  model: openai/clip-vit-base-patch32
+  batch_size: 32
+
+umap:
+  max_points: 500
+
+report:
+  report_to: none

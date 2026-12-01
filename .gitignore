@@ -1,0 +1,28 @@
+# large artifacts / data
+outputs/
+data/
+wandb/
+runs/
+models/
+*.ckpt
+*.pt
+*.npy
+*.faiss
+
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# editors / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# smoke-test reports are throwaway
+reports/smoke/

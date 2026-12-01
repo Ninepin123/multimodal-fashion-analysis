@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmfashion"
+version = "0.1.0"
+description = "Multimodal (image + text + tabular) analysis of a fashion product catalogue with CLIP embeddings, clustering, retrieval and modality ablation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ninepin123" }]
+keywords = ["multimodal", "clip", "fashion", "embedding", "retrieval", "clustering"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyarrow>=14",
+  "pyyaml>=6.0",
+  "scikit-learn>=1.4",
+  "matplotlib>=3.8",
+  "pillow>=10",
+  "tqdm>=4.66",
+  "torch>=2.1",
+  "transformers>=4.40",
+  "datasets>=2.18",
+  "accelerate>=0.30",
+  "umap-learn>=0.5",
+  "faiss-cpu>=1.7",
+  "plotly>=5.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.4"]
+app = ["streamlit>=1.35"]
+
+[project.urls]
+Homepage = "https://github.com/Ninepin123/multimodal-fashion-analysis"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests", "app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+  "ignore::DeprecationWarning",
+  "ignore::FutureWarning",
+]

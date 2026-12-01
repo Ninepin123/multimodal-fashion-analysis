@@ -1,0 +1,31 @@
+{
+  "task": "articleType",
+  "model": "openai/clip-vit-base-patch32",
+  "prompt_template": "a photo of a {}, a type of fashion product.",
+  "n_classes": 20,
+  "n_test": 6623,
+  "accuracy": 0.8192661935678696,
+  "macro_f1": 0.8248215631593689,
+  "labels": [
+    "Tshirts",
+    "Shirts",
+    "Casual Shoes",
+    "Watches",
+    "Sports Shoes",
+    "Kurtas",
+    "Tops",
+    "Handbags",
+    "Heels",
+    "Sunglasses",
+    "Wallets",
+    "Flip Flops",
+    "Sandals",
+    "Briefs",
+    "Belts",
+    "Backpacks",
+    "Socks",
+    "Formal Shoes",
+    "Perfume and Body Mist",
+    "Jeans"
+  ]
+}

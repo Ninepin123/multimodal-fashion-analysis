@@ -1,0 +1,38 @@
+{
+  "articleType": {
+    "model": "LateFusionMLP",
+    "device": "cpu",
+    "runtime_seconds": 44.43,
+    "trainable_parameters": 242324,
+    "trainable_parameters_pct": 100.0,
+    "epochs_trained": 29,
+    "best_val_macro_f1": 0.9863144834494925,
+    "hyperparameters": {
+      "hidden": 256,
+      "modality_dropout": 0.1,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 60,
+      "patience": 10,
+      "optimizer": "AdamW"
+    }
+  },
+  "usage": {
+    "model": "LateFusionMLP",
+    "device": "cpu",
+    "runtime_seconds": 63.1,
+    "trainable_parameters": 238212,
+    "trainable_parameters_pct": 100.0,
+    "epochs_trained": 31,
+    "best_val_macro_f1": 0.9151894884561382,
+    "hyperparameters": {
+      "hidden": 256,
+      "modality_dropout": 0.1,
+      "lr": 0.001,
+      "batch_size": 64,
+      "max_epochs": 60,
+      "patience": 10,
+      "optimizer": "AdamW"
+    }
+  }
+}
